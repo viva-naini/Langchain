@@ -1,0 +1,56 @@
+{
+  "company_name": "Notion",
+  "research_summary": "Notion is an all-in-one productivity and collaboration platform valued at $10B+ after their Series C. The company has over 30 million users and 500+ employees. In 2023, they launched Notion AI, integrating LLM-powered writing assistance, summarization, and Q&A directly into their workspace product. Their engineering blog highlights a modern stack and a growing AI/ML team focused on expanding LLM capabilities across the platform.",
+  "tech_stack": [
+    "React",
+    "TypeScript",
+    "Node.js",
+    "PostgreSQL",
+    "Kotlin",
+    "Python",
+    "AWS",
+    "Redis"
+  ],
+  "ai_initiatives": "Notion AI launched in 2023 as an integrated LLM-powered assistant offering writing help, summarization, Q&A, and autofill for databases. They've partnered with OpenAI but are exploring multi-model strategies. Their engineering team has published work on prompt engineering, retrieval-augmented generation, and LLM evaluation pipelines.",
+  "key_contacts": [
+    {
+      "name": "Ivan Zhao",
+      "title": "CEO & Co-founder",
+      "relevance": "Ultimate decision maker on AI strategy"
+    },
+    {
+      "name": "Jake Teton-Landis",
+      "title": "Head of AI Engineering",
+      "relevance": "Leads the team building Notion AI"
+    },
+    {
+      "name": "Shao-Hua Wang",
+      "title": "VP of Engineering",
+      "relevance": "Oversees engineering org and infrastructure decisions"
+    }
+  ],
+  "icp_score": 9,
+  "fit_reasons": [
+    "Notion AI is a production LLM product used by millions \u2014 high LLM-in-production signal",
+    "Large engineering team (500+ employees) with dedicated AI/ML org",
+    "Series C at $10B+ valuation \u2014 well-funded with budget for developer tooling",
+    "Exploring multi-model strategies \u2014 LangChain's model-agnostic framework is a natural fit"
+  ],
+  "objection_risks": [
+    "May have built proprietary LLM orchestration tooling in-house",
+    "Current OpenAI partnership could limit interest in framework-level tooling",
+    "Large enough to build vs. buy"
+  ],
+  "recommended_angle": "LangSmith for LLM observability \u2014 help their AI team debug and evaluate Notion AI at scale across millions of daily interactions",
+  "skipped_outreach": false,
+  "email_draft": "Hi Jake,\n\nI've been following Notion AI's evolution \u2014 the way you've woven LLM capabilities into databases, writing, and Q&A is genuinely impressive.\n\nAt that scale, debugging LLM behavior across millions of daily interactions gets painful fast. Teams like yours typically struggle with tracing why a specific summarization failed or why Q&A hallucinated for a particular user.\n\nLangSmith gives you production-grade tracing, evaluation, and monitoring for every LLM call \u2014 so your team can catch regressions before users do.\n\nWould you be open to a 15-minute call this week to see if it's relevant to what you're building?",
+  "subject_lines": [
+    "Debugging Notion AI at scale",
+    "LLM observability for Notion's AI team",
+    "Quick question about Notion AI's LLM stack"
+  ],
+  "linkedin_message": "Hi Jake \u2014 Notion AI's LLM integration is impressive work. We help teams like yours debug and monitor LLM calls in production with LangSmith. Worth a quick chat?",
+  "review_passed": true,
+  "review_feedback": "",
+  "review_attempts": 1
+}

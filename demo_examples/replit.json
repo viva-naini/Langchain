@@ -1,0 +1,56 @@
+{
+  "company_name": "Replit",
+  "research_summary": "Replit is a cloud-based IDE and developer platform with over 25 million users. The company raised $97.4M in Series B funding led by a]16z, reaching a $1.16B valuation. Replit has made AI a core part of their product with Replit AI (formerly Ghostwriter), offering code completion, generation, debugging, and natural language-to-code features. They recently launched the Replit Agent, an autonomous coding assistant that can build entire applications from natural language descriptions.",
+  "tech_stack": [
+    "Python",
+    "TypeScript",
+    "Go",
+    "GCP",
+    "Kubernetes",
+    "Nix",
+    "PostgreSQL",
+    "gRPC"
+  ],
+  "ai_initiatives": "Replit AI (Ghostwriter) provides code completion, generation, and transformation. The Replit Agent is an autonomous AI coding assistant that plans, builds, and deploys apps. They train custom code models and have partnered with Google for model access. Their team actively publishes research on code LLMs and AI-assisted development.",
+  "key_contacts": [
+    {
+      "name": "Amjad Masad",
+      "title": "CEO & Co-founder",
+      "relevance": "Drives AI-first product strategy"
+    },
+    {
+      "name": "Michele Catasta",
+      "title": "VP of AI",
+      "relevance": "Leads AI/ML team and model development"
+    },
+    {
+      "name": "Haya Odeh",
+      "title": "Head of Engineering",
+      "relevance": "Oversees platform engineering"
+    }
+  ],
+  "icp_score": 9,
+  "fit_reasons": [
+    "Replit Agent is a production autonomous AI agent \u2014 direct LangGraph use case",
+    "Actively training and deploying code LLMs at scale",
+    "Well-funded ($97.4M Series B) with AI as core product differentiator",
+    "AI team is building complex multi-step agent workflows"
+  ],
+  "objection_risks": [
+    "Training custom models \u2014 may see themselves as building the stack, not consuming it",
+    "Google partnership could steer them toward Google AI tooling",
+    "Strong internal engineering culture \u2014 may prefer building in-house"
+  ],
+  "recommended_angle": "LangGraph for the Replit Agent's orchestration layer \u2014 purpose-built for multi-step agent workflows with state management and human-in-the-loop",
+  "skipped_outreach": false,
+  "email_draft": "Hi Michele,\n\nThe Replit Agent is one of the most ambitious AI coding assistants I've seen \u2014 planning, building, and deploying apps autonomously is no small feat.\n\nAgent workflows at that complexity usually hit pain points around state management, error recovery, and debugging multi-step reasoning. LangGraph is purpose-built for exactly this \u2014 stateful agent orchestration with built-in checkpointing and human-in-the-loop.\n\nI'd love to share how other teams building autonomous agents have used it. Open to a quick 15-minute call?",
+  "subject_lines": [
+    "Agent orchestration for Replit Agent",
+    "LangGraph + autonomous coding agents",
+    "How teams scale AI agent workflows"
+  ],
+  "linkedin_message": "Hi Michele \u2014 the Replit Agent is impressive work. LangGraph is built for exactly this kind of stateful agent orchestration. Would love to share how similar teams use it.",
+  "review_passed": true,
+  "review_feedback": "",
+  "review_attempts": 1
+}

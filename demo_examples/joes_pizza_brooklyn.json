@@ -1,0 +1,27 @@
+{
+  "company_name": "Joe's Pizza Brooklyn",
+  "research_summary": "Joe's Pizza is a well-known New York-style pizzeria in Brooklyn, NY, established in 1975. It's a single-location or small-chain restaurant famous for its classic New York slice. The business is a traditional food service operation with no known technology team or AI initiatives. They have a basic web presence and use standard restaurant tools like POS systems and delivery platforms.",
+  "tech_stack": [
+    "POS system",
+    "Yelp",
+    "Google Business"
+  ],
+  "ai_initiatives": "Not found",
+  "key_contacts": [],
+  "icp_score": 1,
+  "fit_reasons": [],
+  "objection_risks": [
+    "No engineering team or technical staff",
+    "No AI/ML usage or plans",
+    "Small local business \u2014 not a software company",
+    "No budget or need for developer tooling"
+  ],
+  "recommended_angle": "Not recommended \u2014 company is outside LangChain's ICP entirely",
+  "skipped_outreach": true,
+  "email_draft": "",
+  "subject_lines": [],
+  "linkedin_message": "",
+  "review_passed": false,
+  "review_feedback": "",
+  "review_attempts": 0
+}

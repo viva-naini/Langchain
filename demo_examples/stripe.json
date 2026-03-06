@@ -1,0 +1,59 @@
+{
+  "company_name": "Stripe",
+  "research_summary": "Stripe is a global payments infrastructure company valued at $50B+, serving millions of businesses from startups to Fortune 500s. With 8,000+ employees, Stripe has a massive engineering organization. They've been integrating AI across their products \u2014 from fraud detection (Stripe Radar) to developer experience (Stripe Docs AI, natural language support queries). Their engineering blog is one of the most respected in the industry, covering distributed systems, ML, and infrastructure at scale.",
+  "tech_stack": [
+    "Ruby",
+    "Java",
+    "Scala",
+    "Go",
+    "Python",
+    "TypeScript",
+    "AWS",
+    "Kubernetes",
+    "Apache Kafka",
+    "TensorFlow"
+  ],
+  "ai_initiatives": "Stripe Radar uses ML for fraud detection across billions of transactions. They've added AI-powered features to Stripe Docs (natural language search), customer support, and revenue optimization. Stripe has published research on applying LLMs to financial document understanding and is exploring generative AI for developer tooling.",
+  "key_contacts": [
+    {
+      "name": "David Singleton",
+      "title": "CTO",
+      "relevance": "Oversees all technical strategy including AI adoption"
+    },
+    {
+      "name": "Rob Wise",
+      "title": "Head of ML Infrastructure",
+      "relevance": "Leads ML platform and tooling decisions"
+    },
+    {
+      "name": "Emily Zhang",
+      "title": "Engineering Director, AI Products",
+      "relevance": "Drives AI feature development"
+    }
+  ],
+  "icp_score": 7,
+  "fit_reasons": [
+    "Active AI/LLM features in production (Docs AI, support AI, Radar ML)",
+    "Massive engineering team (8,000+) with dedicated ML infrastructure org",
+    "Public company-scale \u2014 significant budget for developer tooling",
+    "Exploring generative AI for developer experience"
+  ],
+  "objection_risks": [
+    "Highly mature engineering org \u2014 likely has proprietary ML infrastructure",
+    "Primary ML use case is fraud detection (traditional ML, not LLM-heavy)",
+    "Enterprise procurement process could be slow",
+    "May view LLM tooling as non-core to payments focus"
+  ],
+  "recommended_angle": "LangSmith for observability of their LLM-powered developer tools (Docs AI, support) \u2014 complement their existing ML infrastructure rather than replace it",
+  "skipped_outreach": false,
+  "email_draft": "Hi Rob,\n\nStripe's ML infrastructure is world-class \u2014 Radar alone processes billions of transactions. I'm curious how you're approaching observability for the newer LLM-powered features like Docs AI and the support assistant.\n\nThose workloads are fundamentally different from traditional ML \u2014 nondeterministic, hard to evaluate, tough to debug in production. LangSmith gives teams a purpose-built observability layer for LLM calls without replacing existing ML infra.\n\nWould 15 minutes to compare notes be useful?",
+  "subject_lines": [
+    "LLM observability at Stripe",
+    "Monitoring Stripe's AI-powered docs",
+    "Quick question about Stripe's LLM stack"
+  ],
+  "linkedin_message": "Hi Rob \u2014 Stripe Radar is impressive ML at scale. Curious how you're approaching observability for the newer LLM features like Docs AI. LangSmith is built for exactly this.",
+  "review_passed": true,
+  "review_feedback": "",
+  "review_attempts": 1
+}
